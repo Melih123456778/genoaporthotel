@@ -978,7 +978,7 @@ body {
   position: relative;                 /* overlay düzgün dursun */
   min-height: 500px;
 
-  background-image: url("https://res.cloudinary.com/doqhdodfl/image/upload/v1769795978/slider-istanbul-3_x4vglh.jpg"); /* yolu buna göre ayarla */
+  background-image: url("https://res.cloudinary.com/doqhdodfl/image/upload/f_auto,q_auto,w_1600/v1769795978/slider-istanbul-3_x4vglh.jpg"); /* yolu buna göre ayarla */
   background-size: cover;
   background-position: center; 
   background-repeat: no-repeat;
